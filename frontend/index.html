@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRMIST Kattankulathur - Admissions & Counseling AI Bot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+  <!-- Markdown parser for rich responses -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar / Navigation Drawer -->
+    <aside class="sidebar">
+      <div class="brand-section">
+        <div class="brand-logo-wrap">
+          <div class="srm-logo-emblem">SRM</div>
+          <div class="brand-text">
+            <h2>SRMIST KTR</h2>
+            <span class="subtext">Kattankulathur Campus</span>
+          </div>
+        </div>
+        <div class="campus-badge">
+          <span class="pulse-dot"></span> NAAC A++ Grade | NIRF Top Ranked
+        </div>
+      </div>
+
+      <div class="quick-nav-section">
+        <div class="section-label">QUICK TOOLS</div>
+        <button class="nav-btn" id="open-fee-calculator-btn">
+          <span class="icon">🧮</span>
+          <span class="btn-text">Fee Calculator (₹)</span>
+        </button>
+        <button class="nav-btn" id="open-exam-tracker-btn">
+          <span class="icon">📝</span>
+          <span class="btn-text">SRMJEEE vs JEE Main</span>
+        </button>
+        <button class="nav-btn" id="open-courses-catalog-btn">
+          <span class="icon">🎓</span>
+          <span class="btn-text">Courses & Cutoffs</span>
+        </button>
+        <button class="nav-btn" id="open-scholarship-btn">
+          <span class="icon">🏆</span>
+          <span class="btn-text">Scholarships & Waivers</span>
+        </button>
+      </div>
+
+      <div class="quick-info-box">
+        <div class="info-title">⭐ Key Admission Facts</div>
+        <div class="info-item">
+          <strong>SRMJEEE:</strong> NO negative marking (125 Qs)
+        </div>
+        <div class="info-item">
+          <strong>JEE Main:</strong> Directly accepted at KTR
+        </div>
+        <div class="info-item">
+          <strong>Currency:</strong> Indian Rupees (₹ INR)
+        </div>
+        <div class="info-item">
+          <strong>Founder's Award:</strong> 100% Free Seats
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="util-btn" id="open-settings-btn" title="Settings & API Key">
+          <span>⚙️ Settings</span>
+        </button>
+        <button class="util-btn theme-toggle-btn" id="theme-toggle-btn" title="Toggle Dark/Light Mode">
+          <span id="theme-icon">☀️</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Chat Workspace -->
+    <main class="chat-workspace">
+      <!-- Top Bar -->
+      <header class="chat-header">
+        <div class="header-title-box">
+          <div class="header-avatar">🏛️</div>
+          <div>
+            <h1>SRM Admissions & Counseling Counselor</h1>
+            <p class="header-subtitle">Official AI Advisory for Courses, Fees in ₹, SRMJEEE & JEE Main Admissions</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="currency-tag">₹ INR (Rupees)</div>
+          <button class="clear-chat-btn" id="clear-chat-btn" title="Reset Conversation">
+            <span>🗑️ Reset Chat</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Message Container -->
+      <div class="messages-container" id="messages-container">
+        <!-- Messages rendered dynamically -->
+      </div>
+
+      <!-- Quick Action Chips -->
+      <div class="action-chips-container" id="action-chips-container">
+        <button class="chip" data-query="What is the fee for B.Tech CSE Core?">💰 B.Tech CSE Fees</button>
+        <button class="chip" data-query="Compare SRMJEEE and JEE Main admission routes">🎯 SRMJEEE vs JEE Main</button>
+        <button class="chip" data-query="Hostel fees and mess options at Kattankulathur">🏢 Hostel & Room Fees</button>
+        <button class="chip" data-query="Founder's and Merit Scholarship criteria">🏆 100% Scholarships</button>
+        <button class="chip" data-query="What is the expected SRMJEEE cutoff rank for CSE?">📊 CSE Cutoff Ranks</button>
+        <button class="chip" data-query="SRMJEEE exam pattern, duration and marking scheme">📝 SRMJEEE Exam Pattern</button>
+      </div>
+
+      <!-- Input Area -->
+      <footer class="chat-input-area">
+        <div class="input-wrapper">
+          <textarea
+            id="chat-textarea"
+            placeholder="Ask about fees (in ₹), courses, SRMJEEE 2026/2027, JEE Main route, hostel charges..."
+            rows="1"
+          ></textarea>
+          <div class="input-tools">
+            <button class="voice-btn" id="voice-input-btn" title="Voice Search (Speech to Text)">
+              <span class="mic-icon">🎙️</span>
+            </button>
+            <button class="send-btn" id="send-message-btn" title="Send Message">
+              <span>Send</span>
+              <span class="send-arrow">➔</span>
+            </button>
+          </div>
+        </div>
+        <div class="input-footnote">
+          Official figures for <strong>SRMIST Kattankulathur (KTR)</strong> Campus. Powered by Hybrid Local Knowledge & Gemini AI.
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Modal: Fee Calculator -->
+  <div class="modal-overlay" id="fee-calculator-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>🧮 SRM Kattankulathur Fee Calculator</h3>
+        <button class="modal-close-btn" data-close="fee-calculator-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Select Degree / Course:</label>
+          <select id="calc-course-select" class="form-control">
+            <!-- Dynamically populated -->
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Hostel & Room Choice (Includes Meals):</label>
+          <select id="calc-hostel-select" class="form-control">
+            <option value="0">Non-AC 3/4 Sharing (Common Bath) - ₹1,15,000 / yr</option>
+            <option value="1">Non-AC 2/3 Sharing (Attached Bath) - ₹1,45,000 / yr</option>
+            <option value="2" selected>AC 3 Sharing (Attached Bath) - ₹2,15,000 / yr</option>
+            <option value="3">AC 2 Sharing (Attached Bath) - ₹2,60,000 / yr</option>
+            <option value="4">Deluxe AC Single Room - ₹3,15,000 / yr</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Scholarship Concession:</label>
+          <select id="calc-scholarship-select" class="form-control">
+            <option value="0">No Scholarship (0%)</option>
+            <option value="10">SRMJEEE Rank 2001–3000 (10% Waiver)</option>
+            <option value="25">SRMJEEE Rank 1001–2000 (25% Waiver)</option>
+            <option value="50">SRMJEEE Rank 501–1000 / JEE Main 85–90%ile (50% Waiver)</option>
+            <option value="75">SRMJEEE Rank 101–500 / JEE Main 90–95%ile (75% Waiver)</option>
+            <option value="100">Founder's Scholarship (Rank 1–100 / JEE Main 95+%ile) (100% Free Seat)</option>
+          </select>
+        </div>
+
+        <div class="calc-results-card" id="calc-results-card">
+          <div class="calc-row">
+            <span>Annual Base Tuition:</span>
+            <strong id="calc-res-tuition">₹4,75,000</strong>
+          </div>
+          <div class="calc-row text-success">
+            <span>Scholarship Savings:</span>
+            <strong id="calc-res-savings">- ₹0</strong>
+          </div>
+          <div class="calc-row">
+            <span>Net Annual Tuition:</span>
+            <strong id="calc-res-net-tuition">₹4,75,000</strong>
+          </div>
+          <div class="calc-row">
+            <span>Annual Hostel & Mess:</span>
+            <strong id="calc-res-hostel">₹2,15,000</strong>
+          </div>
+          <div class="calc-row">
+            <span>One-Time Caution & Registration:</span>
+            <strong>₹20,000</strong>
+          </div>
+          <hr class="calc-divider">
+          <div class="calc-row total-row">
+            <span>1st Year Estimated Grand Total:</span>
+            <strong id="calc-res-first-year" class="highlight-price">₹7,10,000</strong>
+          </div>
+          <div class="calc-row sub-total-row">
+            <span>Subsequent Annual Expense:</span>
+            <strong id="calc-res-subsequent">₹6,90,000 / year</strong>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close-btn" data-close="fee-calculator-modal">Close</button>
+        <button class="btn btn-primary" id="ask-calculated-fee-btn">Ask Chatbot About This Program</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Courses & Cutoff Catalog -->
+  <div class="modal-overlay" id="courses-catalog-modal">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h3>🎓 SRM Kattankulathur Courses, Fees & Cutoffs Catalog</h3>
+        <button class="modal-close-btn" data-close="courses-catalog-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="filter-bar">
+          <input type="text" id="course-filter-input" placeholder="Search by course name, branch, degree (e.g. CSE, AI, Mech, MBA)..." class="form-control">
+        </div>
+        <div class="table-responsive">
+          <table class="data-table" id="courses-table">
+            <thead>
+              <tr>
+                <th>Course Name</th>
+                <th>Degree</th>
+                <th>Annual Tuition (₹)</th>
+                <th>SRMJEEE Cutoff Rank</th>
+                <th>Exams Accepted</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="courses-table-body">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: SRMJEEE vs JEE Main Tracker -->
+  <div class="modal-overlay" id="exam-tracker-modal">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h3>📝 SRMJEEE & JEE Main Admissions Guide</h3>
+        <button class="modal-close-btn" data-close="exam-tracker-modal">&times;</button>
+      </div>
+      <div class="modal-body" id="exam-tracker-body">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Settings (Gemini API Key) -->
+  <div class="modal-overlay" id="settings-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>⚙️ Chatbot Settings & AI Engine</h3>
+        <button class="modal-close-btn" data-close="settings-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Google Gemini API Key (Optional):</label>
+          <input type="password" id="gemini-api-key-input" placeholder="AIzaSy..." class="form-control">
+          <small class="form-help">
+            If provided, unlocks deep generative conversational counseling powered by Gemini Flash. 
+            If blank, the chatbot automatically uses the built-in factual local knowledge engine with 100% accuracy.
+          </small>
+        </div>
+        <div class="form-group">
+          <label>Counselor Style:</label>
+          <select id="counselor-style-select" class="form-control">
+            <option value="encouraging">Encouraging & Comprehensive Counselor (Recommended)</option>
+            <option value="concise">Concise & Direct (Fast Bullet Points)</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close-btn" data-close="settings-modal">Cancel</button>
+        <button class="btn btn-primary" id="save-settings-btn">Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

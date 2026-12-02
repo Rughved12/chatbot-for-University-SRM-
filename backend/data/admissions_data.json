@@ -1,0 +1,488 @@
+{
+  "campus_info": {
+    "name": "SRM Institute of Science and Technology (SRMIST)",
+    "campus": "Kattankulathur (KTR) Main Campus",
+    "location": "Kattankulathur, Chengalpattu District, Chennai, Tamil Nadu - 603203",
+    "accreditation": "NAAC A++ Grade, UGC Category 1, NIRF Top 20, ABET Accredited",
+    "currency": "INR (₹)",
+    "official_website": "https://www.srmist.edu.in",
+    "admission_portal": "https://applications.srmist.edu.in",
+    "contact": {
+      "phone": "+91-44-27417000, +91-44-27455510",
+      "email": "admissions.india@srmist.edu.in",
+      "helpdesk_hours": "Monday - Saturday, 9:00 AM - 5:30 PM IST"
+    },
+    "placements": {
+      "highest_package": "₹1.02 Crore/year (International) / ₹57 LPA (Domestic)",
+      "average_package": "₹7.58 LPA (Overall) / ₹10.5 LPA (CSE & IT Streams)",
+      "top_recruiters": ["Microsoft", "Google", "Amazon", "Cisco", "Adobe", "TCS", "Wipro", "Cognizant", "Infosys", "Barclays", "Samsung"],
+      "total_offers": "8500+ offers with 1100+ visiting companies"
+    }
+  },
+  "entrance_exams": [
+    {
+      "id": "srmjeee-ug",
+      "name": "SRMJEEE (UG)",
+      "full_name": "SRM Joint Engineering Entrance Examination (Undergraduate)",
+      "target_programs": ["B.Tech (All Specializations)"],
+      "focus": "Primary entrance exam for SRMIST Kattankulathur B.Tech admissions",
+      "mode": "Remote Proctored Online Examination (RPOM) - take from home or designated test centers",
+      "application_fee": "₹1,400 per phase",
+      "eligibility": "Passed 10+2 or equivalent with minimum 60% aggregate in Physics, Mathematics and Chemistry / Biology / Computer Science from CBSE, ISC, or recognized State Boards.",
+      "exam_duration": "2 Hours 30 Minutes (150 minutes)",
+      "total_questions": 125,
+      "marking_scheme": "+1 mark for each correct answer. NO NEGATIVE MARKING (0 deduction for incorrect answers).",
+      "sections": [
+        {"subject": "Mathematics (or Biology for Biotech/Biomedical)", "questions": 40, "marks": 40},
+        {"subject": "Physics", "questions": 35, "marks": 35},
+        {"subject": "Chemistry", "questions": 35, "marks": 35},
+        {"subject": "English", "questions": 5, "marks": 5},
+        {"subject": "Aptitude", "questions": 10, "marks": 10}
+      ],
+      "phases": [
+        {"phase": "Phase 1", "timeline": "Applications close mid-April, Exam in late April"},
+        {"phase": "Phase 2", "timeline": "Applications close early June, Exam in mid June"},
+        {"phase": "Phase 3", "timeline": "Applications close early July, Exam in early July"}
+      ],
+      "important_tips": "No negative marking makes it beneficial to attempt all 125 questions! Candidates can appear in multiple phases; highest rank/score is considered for seat allotment."
+    },
+    {
+      "id": "jee-main",
+      "name": "JEE Main",
+      "full_name": "Joint Entrance Examination (Main)",
+      "target_programs": ["B.Tech (All Specializations)"],
+      "focus": "National Level Engineering Entrance Exam accepted at SRM KTR",
+      "mode": "Computer Based Test (CBT) by NTA",
+      "srm_policy": "SRMIST Kattankulathur explicitly accepts JEE Main scores for direct admission and merit scholarships! Candidates with high JEE Main percentiles can bypass SRMJEEE or qualify for up to 100% Founder's scholarship.",
+      "eligibility": "Passed 10+2 with PCM and minimum 60% aggregate marks.",
+      "scholarship_benefits": [
+        "95.0 to 100 Percentile: 100% Tuition Fee Waiver (Founder's Scholarship)",
+        "90.0 to 94.99 Percentile: 75% Tuition Fee Concession",
+        "85.0 to 89.99 Percentile: 50% Tuition Fee Concession"
+      ]
+    },
+    {
+      "id": "srmjeem",
+      "name": "SRMJEEM",
+      "full_name": "SRM Joint Entrance Examination for Management",
+      "target_programs": ["MBA (General)", "MBA (Business Analytics)", "MBA (Banking & Financial Services)"],
+      "focus": "SRM's internal entrance exam for School of Management Kattankulathur",
+      "mode": "Remote Proctored Online Mode",
+      "application_fee": "₹1,200",
+      "eligibility": "Graduation with minimum 50% aggregate marks in any discipline.",
+      "other_accepted_exams": ["CAT", "MAT", "XAT", "CMAT", "NMAT", "TANCET", "GMAT"]
+    },
+    {
+      "id": "srmjeee-pg",
+      "name": "SRMJEEE (PG) / GATE",
+      "full_name": "SRM Joint Entrance Examination (Postgraduate) & GATE",
+      "target_programs": ["M.Tech (All Specializations)"],
+      "focus": "Entrance route for M.Tech programs at KTR campus",
+      "eligibility": "B.E. / B.Tech in relevant branch with minimum 50% aggregate.",
+      "special_privilege": "GATE qualified candidates receive direct admission plus a monthly stipend/scholarship."
+    },
+    {
+      "id": "neet-ug",
+      "name": "NEET (UG)",
+      "full_name": "National Eligibility cum Entrance Test (Undergraduate)",
+      "target_programs": ["MBBS", "BDS"],
+      "focus": "Mandatory entrance examination for Medical & Dental admissions at SRM Medical College Hospital & Research Centre KTR",
+      "eligibility": "10+2 with Physics, Chemistry, Biology/Biotechnology with minimum 50% aggregate (40% for reserved categories).",
+      "admission_process": "Admissions are conducted strictly through DGHS / MCC All-India Deemed University Online Counselling based on NEET All-India Rank."
+    }
+  ],
+  "courses": [
+    {
+      "id": "btech-cse-core",
+      "name": "B.Tech Computer Science and Engineering (Core)",
+      "degree": "B.Tech",
+      "department": "School of Computing",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 475000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1900000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 9,500 (KTR Campus)",
+      "eligibility": "10+2 with Physics, Chemistry, and Mathematics (minimum 60% aggregate)",
+      "highlights": "Flagship program at Kattankulathur with highest placement records, global tech labs, Google/NVIDIA centers.",
+      "career_scope": "Software Architect, Cloud Engineer, Full-Stack Developer, AI Engineer, Systems Engineer"
+    },
+    {
+      "id": "btech-cse-aiml",
+      "name": "B.Tech CSE with specialization in AI & Machine Learning",
+      "degree": "B.Tech",
+      "department": "School of Computing",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 475000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1900000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 11,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Deep Learning, NLP, Computer Vision, Robotics, GPU clusters, high demand in AI industry.",
+      "career_scope": "AI Engineer, Machine Learning Specialist, Data Scientist, Prompt Engineer"
+    },
+    {
+      "id": "btech-cse-ds",
+      "name": "B.Tech CSE with specialization in Data Science",
+      "degree": "B.Tech",
+      "department": "School of Computing",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 450000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1800000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 14,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Big Data processing, Predictive Analytics, Python/R, Business Intelligence.",
+      "career_scope": "Data Analyst, Quantitative Modeler, Big Data Engineer"
+    },
+    {
+      "id": "btech-cse-cyber",
+      "name": "B.Tech CSE with specialization in Cyber Security",
+      "degree": "B.Tech",
+      "department": "School of Computing",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 450000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1800000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 15,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Ethical Hacking, Network Defense, Cryptography, SOC operations, Forensics.",
+      "career_scope": "Security Analyst, Penetration Tester, Cyber Defense Consultant"
+    },
+    {
+      "id": "btech-cse-cloud",
+      "name": "B.Tech CSE with specialization in Cloud Computing",
+      "degree": "B.Tech",
+      "department": "School of Computing",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 425000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1700000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 16,500",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "AWS, Azure, Google Cloud partnerships, DevOps, Kubernetes, Microservices.",
+      "career_scope": "DevOps Engineer, Cloud Architect, Site Reliability Engineer (SRE)"
+    },
+    {
+      "id": "btech-it",
+      "name": "B.Tech Information Technology (IT)",
+      "degree": "B.Tech",
+      "department": "School of Computing",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 400000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1600000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 18,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Enterprise software development, Database systems, IT infrastructure.",
+      "career_scope": "Software Developer, Enterprise IT Consultant, Solutions Architect"
+    },
+    {
+      "id": "btech-ece",
+      "name": "B.Tech Electronics and Communication Engineering (ECE)",
+      "degree": "B.Tech",
+      "department": "School of Electrical & Electronics",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 300000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1200000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 26,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "VLSI design, Embedded Systems, 5G/6G communication, IoT hardware.",
+      "career_scope": "VLSI Engineer, Embedded Systems Developer, RF Telecom Engineer"
+    },
+    {
+      "id": "btech-eee",
+      "name": "B.Tech Electrical and Electronics Engineering (EEE)",
+      "degree": "B.Tech",
+      "department": "School of Electrical & Electronics",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 250000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1000000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 35,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Electric Vehicles (EV), Renewable Energy, Power Electronics, Smart Grids.",
+      "career_scope": "EV Powertrain Engineer, Power Systems Specialist, Automation Engineer"
+    },
+    {
+      "id": "btech-mechanical",
+      "name": "B.Tech Mechanical Engineering",
+      "degree": "B.Tech",
+      "department": "School of Mechanical Engineering",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 250000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1000000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 45,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Robotics, 3D printing & additive manufacturing, Automotive design, Formula student team.",
+      "career_scope": "Design Engineer, Robotics Specialist, Automotive Systems Engineer"
+    },
+    {
+      "id": "btech-aerospace",
+      "name": "B.Tech Aerospace Engineering",
+      "degree": "B.Tech",
+      "department": "School of Mechanical Engineering",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 375000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1500000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 24,000",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Flight mechanics, Aerodynamics, Rocket propulsion, Drone engineering, ISRO tie-ups.",
+      "career_scope": "Avionics Specialist, Propulsion Engineer, Aerospace Structural Analyst"
+    },
+    {
+      "id": "btech-biotech",
+      "name": "B.Tech Biotechnology",
+      "degree": "B.Tech",
+      "department": "School of Bioengineering",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 250000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 1000000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 32,000",
+      "eligibility": "10+2 with PCM or PCB (minimum 60% aggregate)",
+      "highlights": "Genetic engineering, Bioinformatics, Biopharma manufacturing, Vaccine research.",
+      "career_scope": "Bioinformatics Scientist, Clinical Research Associate, Bioprocess Engineer"
+    },
+    {
+      "id": "btech-civil",
+      "name": "B.Tech Civil Engineering",
+      "degree": "B.Tech",
+      "department": "School of Civil Engineering",
+      "duration": "4 Years (8 Semesters)",
+      "annual_tuition_fee": 150000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 600000,
+      "entrance_exams": ["SRMJEEE (UG)", "JEE Main"],
+      "expected_cutoff_rank": "SRMJEEE Rank 1 to 55,000+",
+      "eligibility": "10+2 with PCM (minimum 60% aggregate)",
+      "highlights": "Smart cities, Structural engineering, BIM modeling, Sustainable construction.",
+      "career_scope": "Structural Engineer, Project Management Consultant, Geo-technical Engineer"
+    },
+    {
+      "id": "mtech-cse",
+      "name": "M.Tech Computer Science and Engineering",
+      "degree": "M.Tech",
+      "department": "School of Computing",
+      "duration": "2 Years (4 Semesters)",
+      "annual_tuition_fee": 160000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 320000,
+      "entrance_exams": ["GATE", "SRMJEEE (PG)"],
+      "eligibility": "B.E. / B.Tech in CSE / IT or MCA with minimum 50% aggregate.",
+      "highlights": "Advanced research labs, stipend for GATE scorers, top R&D placements.",
+      "career_scope": "Research Scientist, Lead Architect, Principal Engineer"
+    },
+    {
+      "id": "mba-gen",
+      "name": "MBA (Master of Business Administration)",
+      "degree": "MBA",
+      "department": "SRM School of Management (KTR)",
+      "duration": "2 Years (4 Semesters)",
+      "annual_tuition_fee": 450000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 900000,
+      "entrance_exams": ["CAT", "MAT", "XAT", "CMAT", "TANCET", "SRMJEEM"],
+      "expected_cutoff_rank": "CAT 70+ percentile, MAT 600+ score, or SRMJEEM Qualified",
+      "eligibility": "Bachelor's degree in any discipline with minimum 50% aggregate marks.",
+      "highlights": "Dual specialization options in Marketing, Finance, HR, Operations, Business Analytics; 100% placement assistance.",
+      "career_scope": "Management Consultant, Product Manager, Investment Banker, HR Business Partner"
+    },
+    {
+      "id": "bba",
+      "name": "BBA (Bachelor of Business Administration)",
+      "degree": "BBA",
+      "department": "Faculty of Management",
+      "duration": "3 Years (6 Semesters)",
+      "annual_tuition_fee": 140000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 420000,
+      "entrance_exams": ["Merit in 10+2"],
+      "eligibility": "10+2 passed with minimum 50% aggregate in any stream.",
+      "highlights": "Strong foundation in corporate management, startup incubation cell.",
+      "career_scope": "Business Development Associate, Financial Analyst, Marketing Executive"
+    },
+    {
+      "id": "bca",
+      "name": "BCA (Bachelor of Computer Applications)",
+      "degree": "BCA",
+      "department": "Faculty of Science & Humanities",
+      "duration": "3 Years (6 Semesters)",
+      "annual_tuition_fee": 125000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 375000,
+      "entrance_exams": ["Merit in 10+2 with Mathematics/CS"],
+      "eligibility": "10+2 with Mathematics or Computer Science / Business Maths with min 50%.",
+      "highlights": "Full stack web development, Java, Python, Cloud computing fundamentals.",
+      "career_scope": "Junior Software Engineer, Web Developer, Quality Assurance Tester"
+    },
+    {
+      "id": "mca",
+      "name": "MCA (Master of Computer Applications)",
+      "degree": "MCA",
+      "department": "Faculty of Science & Humanities",
+      "duration": "2 Years (4 Semesters)",
+      "annual_tuition_fee": 150000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 300000,
+      "entrance_exams": ["TANCET", "SRM Merit"],
+      "eligibility": "BCA / B.Sc Computer Science / B.Sc IT or any graduate with Maths in 10+2 with min 50%.",
+      "highlights": "Direct entry into tier-1 IT product and services recruitment drives.",
+      "career_scope": "Software Developer, Mobile App Developer, Database Administrator"
+    },
+    {
+      "id": "mbbs",
+      "name": "MBBS (Bachelor of Medicine and Bachelor of Surgery)",
+      "degree": "MBBS",
+      "department": "SRM Medical College Hospital & Research Centre",
+      "duration": "4.5 Years + 1 Year Compulsory Rotatory Internship",
+      "annual_tuition_fee": 2500000,
+      "fee_currency": "INR (₹)",
+      "approx_total_tuition": 11250000,
+      "entrance_exams": ["NEET (UG)"],
+      "eligibility": "10+2 with Physics, Chemistry, Biology/Biotechnology with min 50% and qualified NEET UG.",
+      "highlights": "1200+ bedded super-speciality hospital on-campus, high clinical patient exposure.",
+      "career_scope": "Medical Officer, Resident Physician, Clinical Specialist, Post-graduate medical researcher"
+    }
+  ],
+  "hostel_and_living_costs": {
+    "campus": "Kattankulathur (KTR)",
+    "currency": "INR (₹)",
+    "room_types": [
+      {
+        "type": "Non-AC 3/4 Sharing (Common Bath)",
+        "annual_fee": 115000,
+        "features": "Bed, study table, chair, cupboard, Wi-Fi, common washrooms, includes standard mess."
+      },
+      {
+        "type": "Non-AC 2/3 Sharing (Attached Bath)",
+        "annual_fee": 145000,
+        "features": "Attached bathroom, 24/7 solar hot water, study table, wardrobe, standard mess."
+      },
+      {
+        "type": "AC 3 Sharing (Attached Bath)",
+        "annual_fee": 215000,
+        "features": "Air conditioned, attached washroom, backup generator, high-speed Wi-Fi, standard mess."
+      },
+      {
+        "type": "AC 2 Sharing (Attached Bath)",
+        "annual_fee": 260000,
+        "features": "Twin sharing AC room, attached bathroom, premium laundry access, Wi-Fi, standard mess."
+      },
+      {
+        "type": "Deluxe AC Single Occupancy",
+        "annual_fee": 315000,
+        "features": "Private single room, air conditioned, attached bath, refrigerator, premium mess."
+      }
+    ],
+    "mess_options": {
+      "South_Indian_Mess": "Traditional South Indian vegetarian and non-vegetarian meals (included in base hostel fee)",
+      "North_Indian_Mess": "North Indian chapatis, rotis, dals, paneer and chicken varieties (no extra charge)",
+      "Special_International_Mess": "Multi-cuisine, continental and customized diet (additional ₹15,000 - ₹25,000 / year)"
+    },
+    "mandatory_one_time_fees": [
+      {"name": "One-time Admission Registration Fee (Non-refundable)", "amount": 10000},
+      {"name": "Caution Deposit (Refundable upon graduation)", "amount": 10000},
+      {"name": "Amenities & Student Activity Fee (Annual)", "amount": 10000}
+    ]
+  },
+  "scholarships": [
+    {
+      "name": "Founder's Scholarship",
+      "waiver": "100% Tuition Fee Waiver + 100% Hostel & Mess Fee Waiver",
+      "eligibility_criteria": [
+        "SRMJEEE Rank 1 to 100",
+        "JEE Main 95.0 to 100.0 Percentile",
+        "Top rankers / state toppers in CBSE, ISC, and recognized State Boards",
+        "Exemplary National and International Sports Medalists"
+      ]
+    },
+    {
+      "name": "SRMJEEE Merit Scholarship - Category A",
+      "waiver": "75% Tuition Fee Concession",
+      "eligibility_criteria": [
+        "SRMJEEE Rank 101 to 500",
+        "JEE Main 90.0 to 94.99 Percentile"
+      ]
+    },
+    {
+      "name": "SRMJEEE Merit Scholarship - Category B",
+      "waiver": "50% Tuition Fee Concession",
+      "eligibility_criteria": [
+        "SRMJEEE Rank 501 to 1000",
+        "JEE Main 85.0 to 89.99 Percentile"
+      ]
+    },
+    {
+      "name": "SRMJEEE Merit Scholarship - Category C",
+      "waiver": "25% Tuition Fee Concession",
+      "eligibility_criteria": [
+        "SRMJEEE Rank 1001 to 2000"
+      ]
+    },
+    {
+      "name": "SRMJEEE Merit Scholarship - Category D",
+      "waiver": "10% Tuition Fee Concession",
+      "eligibility_criteria": [
+        "SRMJEEE Rank 2001 to 3000"
+      ]
+    },
+    {
+      "name": "Socio-Economic & Defense Scholarship",
+      "waiver": "25% to 50% Tuition Fee Waiver",
+      "eligibility_criteria": [
+        "Wards of defense personnel, armed forces martyrs, and economically backward students with high academic credentials."
+      ]
+    },
+    {
+      "name": "Sibling & Alumni Concession",
+      "waiver": "10% to 25% Tuition Fee Waiver",
+      "eligibility_criteria": [
+        "Siblings studying concurrently at SRMIST or children of SRM alumni."
+      ]
+    }
+  ],
+  "frequently_asked_questions": [
+    {
+      "question": "Can I get admission to SRM Kattankulathur without giving SRMJEEE?",
+      "answer": "Yes! If you have appeared for JEE Main and scored a competitive percentile, you can apply directly for admission counseling. High JEE Main percentiles (above 85-95%) even qualify for up to 100% scholarship. For non-engineering programs (like BBA, BCA, B.Sc), admission is based on 10+2 qualifying marks."
+    },
+    {
+      "question": "Is there any negative marking in SRMJEEE?",
+      "answer": "NO! There is absolutely ZERO negative marking in SRMJEEE. You receive +1 for every correct answer, and 0 for incorrect or unanswered questions. We strongly advise answering all 125 questions!"
+    },
+    {
+      "question": "What is the fee for B.Tech CSE at Kattankulathur campus?",
+      "answer": "The annual tuition fee for B.Tech Computer Science and Engineering (Core) at Kattankulathur (KTR) campus is ₹4,75,000 per year (totaling ~₹19,00,000 for 4 years). Specializations such as AI/ML are ₹4,75,000/yr, Data Science & Cyber Security are ₹4,50,000/yr, and Cloud Computing is ₹4,25,000/yr. Hostel fees range from ₹1,15,000 to ₹2,60,000/yr depending on AC and room sharing."
+    },
+    {
+      "question": "What rank is required in SRMJEEE to get CSE at KTR campus?",
+      "answer": "For B.Tech CSE (Core) at Kattankulathur campus, the closing cutoff rank is generally between 8,000 and 9,500. For CSE with specializations (AI/ML, Data Science, Cyber Security), ranks up to 12,000 to 15,000 have strong chances."
+    },
+    {
+      "question": "Can I take SRMJEEE from home?",
+      "answer": "Yes! SRMJEEE is conducted via Remote Proctored Online Mode (RPOM). You can take the exam from the comfort of your home using a desktop or laptop equipped with a working webcam, microphone, and stable internet connection."
+    },
+    {
+      "question": "How many phases does SRMJEEE have?",
+      "answer": "SRMJEEE is held in 3 phases (Phase 1 in April, Phase 2 in June, Phase 3 in July). You can take part in one or multiple phases to improve your rank; your best performance is considered during seat allocation."
+    },
+    {
+      "question": "What are the hostel options at SRM KTR campus?",
+      "answer": "Kattankulathur offers a variety of hostels (Paari, Kaari, Oori, Adhiyaman, M-Block, etc.): Non-AC 3/4 sharing is approx ₹1,15,000/yr; Non-AC attached bath is approx ₹1,45,000/yr; AC 3 sharing is ₹2,15,000/yr; AC 2 sharing is ₹2,60,000/yr; and Deluxe single AC is ₹3,15,000/yr. All include mess meals (South Indian or North Indian)."
+    }
+  ]
+}
